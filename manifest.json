@@ -1,0 +1,11 @@
+{
+  "category": "Live TV",
+  "description": "Stream from direct input devices (USB cameras, capture cards) to Live TV",
+  "guid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "name": "Direct Input Live",
+  "overview": "Allows streaming from USB cameras and capture cards to Jellyfin Live TV",
+  "owner": "Your Name",
+  "version": "1.0.0.0",
+  "targetAbi": "10.8.0.0",
+  "sourceUrl": "https://github.com/your-username/DirectInputLivePlugin"
+}
